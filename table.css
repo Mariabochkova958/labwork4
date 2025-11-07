@@ -12,22 +12,6 @@
     padding: 8px 15px;
     border-radius: 3px;    
 }
-nav {
-    text-align: center;
-}
-
-nav a {
-    color:  #630006;
-    text-decoration: none;
-    margin: 0 15px;
-    font-size: 18px;
-}
-
-nav a:hover {
-    color: #8B0000;
-    text-decoration: underline;
-}
-
 table {
     width: 100%;
     border-collapse: collapse;
@@ -55,13 +39,8 @@ th {
 }
 
 tr:nth-child(even) {
-    background-color: #d8c8b8;
+    background-color: #e5e0dc;
 }
-
-tr:hover {
-    background-color: #d8c8b8;
-}
-
-td {
+tr:nth-child(odd) {
     background-color: #d8c8b8;
 }
